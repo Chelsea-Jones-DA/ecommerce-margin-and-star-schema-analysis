@@ -28,6 +28,8 @@ Initial data profiling revealed raw flat files requiring currency standardizatio
 ### 📸 After Cleaning (Normalized 1-to-Many Star Schema)
 After auditing and transforming the tables in **Power Query**, all dimension tables (`Products`, `Customers`, `Stores`, `Exchange Rates`, and a dedicated DAX `Dates` calendar) filter down into the central `Sales` fact table using clean single-directional `1-to-many` relationships, paired with an isolated `_Measures` table.
 
+* **Dataset Scale & Source:** Modeled **62,884 transactional sales lines** (`26,326` unique orders) alongside dimension tables for `Products` (2,517 SKUs), `Customers` (15,266 records), `Stores` (67 locations), and historical `Exchange Rates` (11,215 daily rates). *Source: Maven Analytics Data Playground.*
+
 ![Final Star Schema Model](<screenshots/Final star schema.png>)
 
 ---
